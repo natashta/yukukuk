@@ -1,1 +1,1 @@
-[# yukukuk](https://natashta.github.io/yukukuk/)
+https://natashta.github.io/yukukuk/
